@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bright Future Public School</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{font-family:Poppins,sans-serif;background:#cdd9f5;}
+.navbar{background:linear-gradient(90deg,#69829c,#00c6ff);}
+.hero{
+background:url("https://images.unsplash.com/photo-1588072432836-e10032774350") center/cover;
+height:90vh;display:flex;align-items:center;color:#fff;
+}
+.hero-box{background:rgba(0,0,0,.6);padding:40px;border-radius:15px;}
+.section{padding:70px 0;}
+.card img{height:200px;object-fit:cover;}
+.gallery img,.gallery video{height:200px;object-fit:cover;cursor:pointer;border-radius:12px;}
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:#fff;
+padding:14px 18px;border-radius:50%;
+font-size:24px;text-decoration:none;z-index:999;
+}
+#lightbox{
+display:none;position:fixed;top:0;left:0;width:100%;height:100%;
+background:rgba(0,0,0,.8);justify-content:center;align-items:center;z-index:9999;
+}
+#lightbox img{max-width:90%;max-height:90%;border-radius:15px;}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">Bright Future School</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div id="menu" class="collapse navbar-collapse">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#facilities">Facilities</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#admission">Admission</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<div class="hero-box col-md-6">
+<h1>Shaping Young Minds</h1>
+<p>Nursery to Class 10 • Smart Education • Safe Campus</p>
+<a href="#admission" class="btn btn-warning rounded-pill px-4">Online Admission</a>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<div class="container text-center">
+<h2 class="mb-4">About Our School</h2>
+<p class="col-md-10 mx-auto">
+Bright Future Public School is a co-educational English medium school
+providing quality education from Nursery to Class 10 with modern teaching,
+experienced teachers and strong moral values.
+</p>
+</div>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities" class="section bg-light">
+<div class="container">
+<h2 class="text-center mb-5">Our Facilities</h2>
+<div class="row g-4">
+<div class="col-md-3"><div class="card"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350"><div class="card-body text-center">Smart Classrooms</div></div></div>
+<div class="col-md-3"><div class="card"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"><div class="card-body text-center">Computer Lab</div></div></div>
+<div class="col-md-3"><div class="card"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"><div class="card-body text-center">Library</div></div></div>
+<div class="col-md-3"><div class="card"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7"><div class="card-body text-center">Playground</div></div></div>
+</div>
+
+<h4 class="text-center mt-5">Facility Videos</h4>
+<div class="row g-4 mt-2">
+<div class="col-md-6"><video controls class="w-100 rounded" src="https://www.w3schools.com/html/mov_bbb.mp4"></video></div>
+<div class="col-md-6"><video controls class="w-100 rounded" src="https://www.w3schools.com/html/movie.mp4"></video></div>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+<div class="container">
+<h2 class="text-center mb-5">Gallery</h2>
+<div class="row g-3 gallery">
+<div class="col-md-4"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b" class="w-100" onclick="openLightbox(this.src)"></div>
+<div class="col-md-4"><img src="https://images.unsplash.com/photo-1607453998774-d533f65dac99" class="w-100" onclick="openLightbox(this.src)"></div>
+<div class="col-md-4"><img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238" class="w-100" onclick="openLightbox(this.src)"></div>
+</div>
+
+<h4 class="text-center mt-5">Video Gallery</h4>
+<div class="row mt-3">
+<div class="col-md-6 mx-auto">
+<video controls class="w-100 rounded" src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+</div>
+</div>
+</div>
+</section>
+
+<!-- YOUTUBE -->
+
+
+<!-- ADMISSION (WHATSAPP FORM) -->
+<section id="admission" class="section">
+<div class="container">
+<h2 class="text-center mb-4">Online Admission Form</h2>
+
+<form class="col-md-6 mx-auto bg-white p-4 rounded shadow"
+onsubmit="sendToWhatsApp(event)">
+
+<input id="student" class="form-control mb-3" placeholder="Student Name" required>
+<input id="parent" class="form-control mb-3" placeholder="Parent Name" required>
+
+<select id="class" class="form-control mb-3" required>
+<option value="">Select Class</option>
+<option>Nursery</option><option>LKG</option><option>UKG</option>
+<option>Class 1</option><option>Class 2</option><option>Class 3</option>
+<option>Class 4</option><option>Class 5</option><option>Class 6</option>
+<option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option>
+</select>
+
+<input id="mobile" class="form-control mb-3" placeholder="Mobile Number" required>
+<textarea id="address" class="form-control mb-3" placeholder="Address"></textarea>
+
+<button class="btn btn-success w-100">Submit & Send on WhatsApp</button>
+</form>
+</div>
+</section>
+
+<!-- MAP -->
+<section id="contact" class="section bg-light">
+<div class="container text-center">
+<h2 class="mb-4">School Location</h2>
+<iframe src="https://www.google.com/maps?q=school&output=embed"
+width="100%" height="350" class="rounded"></iframe>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+© 2025 Bright Future Public School | All Rights Reserved
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="this.style.display='none'">
+<img id="lightbox-img">
+</div>
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<a class="whatsapp"
+href="https://wa.me/7479591421?text=Hello%20I%20want%20admission%20details"
+target="_blank">💬</a>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function openLightbox(src){
+document.getElementById("lightbox").style.display="flex";
+document.getElementById("lightbox-img").src=src;
+}
+
+function sendToWhatsApp(e){
+e.preventDefault();
+
+let student = document.getElementById("student").value;
+let parent  = document.getElementById("parent").value;
+let cls     = document.getElementById("class").value;
+let mobile  = document.getElementById("mobile").value;
+let address = document.getElementById("address").value;
+
+let phone = "7479591421"; // 🔴 CHANGE NUMBER
+
+let msg =
+"📌 *New Admission Enquiry*%0A%0A"+
+"👦 Student: "+student+"%0A"+
+"👨‍👩‍👧 Parent: "+parent+"%0A"+
+"🏫 Class: "+cls+"%0A"+
+"📞 Mobile: "+mobile+"%0A"+
+"🏠 Address: "+address;
+
+window.open("https://wa.me/"+phone+"?text="+msg,"_blank");
+}
+</script>
+
+</body>
+</html>

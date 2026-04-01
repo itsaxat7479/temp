@@ -1,0 +1,76 @@
+/* --- GLOBAL VARIABLES --- */
+:root {
+    --primary: #2563EB;      /* Bright Blue */
+    --secondary: #F59E0B;    /* Amber/Orange */
+    --dark: #0F172A;         /* Slate Black */
+    --light: #F8FAFC;        /* Off-white */
+    --glass: rgba(255, 255, 255, 0.95);
+    --font-main: 'Poppins', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: var(--font-main); }
+body { background-color: var(--light); color: var(--dark); overflow-x: hidden; }
+a { text-decoration: none; }
+
+/* --- 1. PREMIUM NAVBAR --- */
+.navbar {
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding: 15px 0;
+}
+.nav-link {
+    font-weight: 500; color: var(--dark) !important; margin: 0 10px; transition: 0.3s;
+}
+.nav-link:hover, .nav-link.active { color: var(--primary) !important; transform: translateY(-2px); }
+.btn-admission {
+    background: linear-gradient(135deg, var(--primary), #1D4ED8);
+    color: white !important; border-radius: 50px; padding: 10px 25px; box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+/* --- 2. HERO SECTION --- */
+.hero-section {
+    padding: 100px 0 60px;
+    background: radial-gradient(circle at top right, #DBEAFE 0%, transparent 40%),
+                radial-gradient(circle at bottom left, #FEF3C7 0%, transparent 40%);
+}
+.hero-title { font-size: 3.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -1px; }
+.hero-img { border-radius: 20px; box-shadow: 20px 20px 0px rgba(37, 99, 235, 0.1); transition: 0.5s; }
+.hero-img:hover { transform: scale(1.02); }
+
+/* --- 3. CARDS & FEATURES --- */
+.feature-card {
+    background: white; border-radius: 16px; padding: 30px; border: 1px solid rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s; height: 100%;
+}
+.feature-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); border-color: var(--primary); }
+.icon-box {
+    width: 60px; height: 60px; background: #EFF6FF; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--primary); margin-bottom: 20px;
+}
+
+/* --- 4. RESULT PORTAL STYLES --- */
+.result-wrapper {
+    min-height: 80vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #f6f8fd 0%, #eef2f3 100%);
+}
+.login-box {
+    background: white; padding: 40px; border-radius: 20px; width: 100%; max-width: 450px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+}
+.result-card {
+    display: none; /* Hidden initially */
+    background: white; border: 2px solid var(--primary); border-radius: 15px; padding: 30px;
+    animation: slideUp 0.5s ease;
+}
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+/* --- 5. ADMISSION FORM --- */
+.form-control {
+    padding: 12px 15px; border-radius: 10px; border: 1px solid #e2e8f0; background: #f8fafc;
+}
+.form-control:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); background: white; }
+
+/* Utilities */
+.text-gradient { background: -webkit-linear-gradient(45deg, var(--primary), #8B5CF6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hidden { display: none !important; }

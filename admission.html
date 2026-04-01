@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Enquiry</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">EduPrime.</a>
+            <a href="index.html" class="btn btn-outline-dark btn-sm rounded-pill">Back Home</a>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-md-5 bg-primary text-white p-4 d-flex flex-column justify-content-center">
+                            <h3>Join Us Today!</h3>
+                            <p class="opacity-75">Start your child's journey towards excellence.</p>
+                            <div class="mt-4">
+                                <p class="mb-1"><i class="fas fa-phone me-2"></i> +91 98765 43210</p>
+                                <p><i class="fas fa-envelope me-2"></i> info@eduprime.com</p>
+                            </div>
+                        </div>
+                        <div class="col-md-7 bg-white p-5">
+                            <h4 class="fw-bold mb-4">Admission Enquiry</h4>
+                            <form id="admissionForm">
+                                <div class="row g-3">
+                                    <div class="col-12">
+                                        <label class="small text-muted fw-bold">Parent Name</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="small text-muted fw-bold">Child Name</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="small text-muted fw-bold">Grade</label>
+                                        <select class="form-control">
+                                            <option>Nursery</option>
+                                            <option>Class 1</option>
+                                            <option>Class 5</option>
+                                            <option>Class 10</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="small text-muted fw-bold">Phone Number</label>
+                                        <input type="tel" class="form-control" required>
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <button type="submit" class="btn btn-dark w-100 py-2 rounded-3">Submit Application</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

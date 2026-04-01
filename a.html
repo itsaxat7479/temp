@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bright Future Public School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f5f7fb;color:#333;scroll-behavior:smooth;}
+header{
+background:linear-gradient(90deg,#007bff,#00c6ff);
+color:#fff;padding:18px 40px;
+display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;
+}
+header h1{font-size:24px;}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:500;}
+
+.hero{
+background:url('https://images.unsplash.com/photo-1588072432836-e10032774350') center/cover no-repeat;
+height:90vh;display:flex;align-items:center;
+}
+.hero div{
+background:rgba(0,0,0,0.6);
+color:#fff;padding:40px;border-radius:12px;
+margin-left:40px;max-width:520px;
+}
+.hero h2{font-size:38px;margin-bottom:10px;}
+.btn{
+display:inline-block;margin-top:15px;
+background:#ffcc00;color:#000;
+padding:12px 28px;border-radius:30px;
+text-decoration:none;font-weight:600;
+}
+
+section{padding:60px 40px;}
+.section-title{text-align:center;font-size:32px;margin-bottom:40px;}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+.card{
+background:#fff;border-radius:15px;
+padding:20px;text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:.3s;
+}
+.card:hover{transform:translateY(-8px);}
+.card img{
+width:100%;height:180px;
+object-fit:cover;border-radius:12px;margin-bottom:15px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+.gallery img,.gallery video{
+width:100%;height:200px;
+object-fit:cover;border-radius:12px;
+cursor:pointer;
+}
+
+form{
+max-width:600px;margin:auto;
+background:#fff;padding:30px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+form input,form textarea,form select{
+width:100%;padding:12px;margin-bottom:15px;
+border:1px solid #ccc;border-radius:8px;
+}
+form button{
+width:100%;padding:12px;
+background:#007bff;color:#fff;
+border:none;border-radius:25px;
+font-size:16px;cursor:pointer;
+}
+
+footer{
+background:#222;color:#fff;
+text-align:center;padding:25px;margin-top:40px;
+}
+
+/* WhatsApp Button */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#fff;
+padding:15px 18px;
+border-radius:50%;
+font-size:24px;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+z-index:999;
+}
+
+/* Lightbox */
+#lightbox{
+display:none;position:fixed;
+top:0;left:0;width:100%;height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;align-items:center;
+z-index:9999;
+}
+#lightbox img{
+max-width:90%;max-height:90%;
+border-radius:15px;
+}
+
+@media(max-width:768px){
+.hero{justify-content:center;}
+.hero div{margin:20px;}
+.hero h2{font-size:26px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bright Future Public School</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#facilities">Facilities</a>
+<a href="#gallery">Gallery</a>
+<a href="#admission">Admission</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Shaping Young Minds for a Bright Future</h2>
+<p>Nursery to Class 10 | Smart Education | Safe Campus</p>
+<a href="#admission" class="btn">Online Admission</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Our School</h2>
+<p style="max-width:900px;margin:auto;text-align:center;">
+Bright Future Public School is a co-educational English medium school
+providing quality education from Nursery to Class 10 with modern facilities
+and experienced teachers.
+</p>
+</section>
+
+<section id="facilities">
+<h2 class="section-title">Our Facilities</h2>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350"><h3>Smart Classrooms</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"><h3>Computer Lab</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"><h3>Library</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7"><h3>Playground</h3></div>
+</div>
+
+<br><h3 style="text-align:center;">Facility Videos</h3><br>
+<div class="gallery">
+<video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+<video controls src="https://www.w3schools.com/html/movie.mp4"></video>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">School Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b" onclick="openLightbox(this.src)">
+<img src="https://images.unsplash.com/photo-1607453998774-d533f65dac99" onclick="openLightbox(this.src)">
+<img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238" onclick="openLightbox(this.src)">
+</div>
+
+<br><h3 style="text-align:center;">Video Gallery</h3><br>
+<div class="gallery">
+<video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">School Activities</h2>
+<iframe width="100%" height="400"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+style="border-radius:15px;" allowfullscreen></iframe>
+</section>
+
+<section id="admission">
+<h2 class="section-title">Online Admission Form</h2>
+<form onsubmit="event.preventDefault();alert('Form Submitted Successfully');">
+<input type="text" placeholder="Student Name" required>
+<input type="text" placeholder="Parent Name" required>
+<select required>
+<option>Select Class</option>
+<option>Nursery</option><option>1</option><option>5</option><option>10</option>
+</select>
+<input type="tel" placeholder="Mobile Number" required>
+<textarea placeholder="Address"></textarea>
+<button>Submit</button>
+</form>
+</section>
+
+<section id="contact">
+<h2 class="section-title">School Location</h2>
+<iframe src="https://www.google.com/maps?q=school&output=embed"
+width="100%" height="350" style="border-radius:15px;"></iframe>
+</section>
+
+<footer>
+<p>© 2025 Bright Future Public School | All Rights Reserved</p>
+</footer>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="this.style.display='none'">
+<img id="lightbox-img">
+</div>
+
+<!-- WhatsApp -->
+<a class="whatsapp"
+href="https://wa.me/7479591421?text=Hello%20I%20want%20admission%20details"
+target="_blank">💬</a>
+
+<script>
+function openLightbox(src){
+document.getElementById("lightbox").style.display="flex";
+document.getElementById("lightbox-img").src=src;
+}
+</script>
+
+</body>
+</html>
